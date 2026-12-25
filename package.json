@@ -1,0 +1,19 @@
+{
+  "name": "3d-1grfe",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-or-later",
+  "scripts": {
+    "test": "node --test",
+    "build": "esbuild src/main.js --bundle --format=esm --minify --target=es2022 --legal-comments=linked --outfile=dist/app.js"
+  },
+  "dependencies": {
+    "three": "0.188.0",
+    "three-bvh-csg": "0.0.19",
+    "three-mesh-bvh": "0.10.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

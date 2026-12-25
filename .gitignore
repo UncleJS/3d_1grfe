@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env*
+# Toyota's copyrighted documents stay on this computer; the list of sources is tracked
+reference/*
+!reference/SOURCES.md

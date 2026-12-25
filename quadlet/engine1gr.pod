@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 UncleJS
+# 1GR-FE viewer pod. Source of truth; scripts/install.sh renders it into
+# ~/.config/containers/systemd/ (with JOB/PORT_OFFSET applied).
+# Registered port range: 10250-10259. Only the app port is published, on localhost.
+[Pod]
+PodName=engine1gr
+PublishPort=127.0.0.1:10250:8080
+Label=app=engine1gr
+Label=engine1gr.instance=engine1gr
